@@ -1,0 +1,17 @@
+{
+  "name": "ctr-force-majeure-hardship-notice",
+  "displayName": "Soạn Thông báo sự kiện bất khả kháng và yêu cầu đàm phán lại hợp đồng",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/ctr-force-majeure-hardship-notice",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Soạn Thông báo sự kiện bất khả kháng và yêu cầu đàm phán lại hợp đồng - Thông báo chính thức về Sự kiện bất khả kháng (Force Majeure) để xin miễn trách | AI Skill Hợp đồng & NĐ 30",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Áp dụng skill ctr-force-majeure-hardship-notice cho nghiệp vụ hiện tại",
+    "Kiểm tra dữ liệu đầu vào và checklist nghiệm thu cho ctr-force-majeure-hardship-notice"
+  ]
+}
